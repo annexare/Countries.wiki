@@ -4,6 +4,7 @@ Next version aims to cover feature requests and data expansion (but still distri
 
 ## Country
 
+* Alpha-3 codes
 * Alternate country names (official names often differ from commonly used)
 * Official & spoken languages
 * Regions
