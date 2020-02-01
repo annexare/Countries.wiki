@@ -27,7 +27,7 @@ Main Country object will have a `native` sub-tree for the same structure as main
 }
 ```
 
-Some `string` fields are to be converted to arrays (phone codes, probably continents (TODO: check Turkey)).
+Some `string` fields are to be converted to arrays (phone codes, continents: see [transcontinental countries](https://en.wikipedia.org/wiki/List_of_transcontinental_countries)).
 
 Add per-country JSON (CSV) files.
 
@@ -36,3 +36,5 @@ Add per-country region JSON (CSV) files.
 (Probably) Add per-country geo-data JSON files.
 
 Add info on use cases and recommended examples of usage.
+
+Add info of related locales (some language codes are related with very high percentage, like in Norway).
